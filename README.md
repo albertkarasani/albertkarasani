@@ -1,14 +1,14 @@
-<a href="https://heyalbi.dev"><img src="hero.svg" width="100%" alt="Albert Karasani. Web portals, AI automations and websites."></a>
+<a href="https://heyalbi.dev"><img src="hero.svg" width="100%" alt="Albert Karasani. Web portals, AI automations and websites. Four glowing models on a desk at night."></a>
 
 ### Ciao, Hallo, Hey. I build the thing, put it online and get it found.
 
 I'm Albert, from Merano in the north of Italy. If something is slow, manual or ugly, I want to fix it. Usually with AI, always with coffee.
 
-**[See my work](https://heyalbi.dev/work/)** · **[Play with my 3D desk](https://heyalbi.dev)** · **[Message me on LinkedIn](https://www.linkedin.com/in/albert-karasani-b36427395/)**
+**[See my work](https://heyalbi.dev/work/)** · **[Play with my 3D desk](https://heyalbi.dev)** · **[Read my blog](https://heyalbi.dev/blog/)** · **[Message me on LinkedIn](https://www.linkedin.com/in/albert-karasani-b36427395/)**
 
 <br>
 
-## Four doors, all live
+## Four projects, all live
 
 <p><a href="https://heyalbi.dev/work/webkeys/"><img src="door-101.svg" width="25%" alt="WebKeys: A portal for digital hotel keys"></a><a href="https://heyalbi.dev/work/flexipass/"><img src="door-102.svg" width="25%" alt="FlexiPass: Website redesign for a digital key company"></a><a href="https://heyalbi.dev/work/flexipax/"><img src="door-103.svg" width="25%" alt="FlexiPax: Website for digital cabin keys at sea"></a><a href="https://heyalbi.dev/work/pamibar/"><img src="door-104.svg" width="25%" alt="Pamibar: Full rebuild for a hotel minibar supplier"></a></p>
 
@@ -25,9 +25,9 @@ I'm Albert, from Merano in the north of Italy. If something is slow, manual or u
 
 ## My website is a desk
 
-<a href="https://heyalbi.dev"><img src="desk.jpg" width="100%" alt="A 3D desk at night with a working laptop, a small robot, coffee and a snow globe"></a>
+<a href="https://heyalbi.dev"><img src="desk.jpg" width="100%" alt="A 3D desk at night with a working laptop, a small robot, a rocket, a phone and a snow globe"></a>
 
-The laptop has a terminal, a browser and Snake. You can ring the bell, throw things and set off fireworks. Three.js, no framework.
+The laptop has a terminal, a browser and Snake. You can pick up the phone, launch the rocket (sometimes it lands on the robot, and the robot is not amused) and turn on the radio to make the little ones dance. Three.js, no framework.
 
 <br>
 
@@ -45,4 +45,4 @@ I work with Next.js, Three.js, Linux, Docker, Caddy, Redis and Cloudflare.
 
 I'm open to interesting projects and conversations worldwide, in Italian, German or English.
 
-**[Write to me on LinkedIn](https://www.linkedin.com/in/albert-karasani-b36427395/)** or read more in [English](https://heyalbi.dev/about/), [Italiano](https://heyalbi.dev/it/) or [Deutsch](https://heyalbi.dev/de/).
+**[Write me a postcard](https://heyalbi.dev/#contact)**, **[message me on LinkedIn](https://www.linkedin.com/in/albert-karasani-b36427395/)** or read more in [English](https://heyalbi.dev/about/), [Italiano](https://heyalbi.dev/it/) or [Deutsch](https://heyalbi.dev/de/).
