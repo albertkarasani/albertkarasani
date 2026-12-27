@@ -1,19 +1,19 @@
-[![Albert Karasani's interactive 3D desk](https://heyalbi.dev/preview.jpg)](https://heyalbi.dev)
+[![Albert Karasani's interactive 3D desk](https://heyalbi.dev/preview.jpg?v=10)](https://heyalbi.dev)
 
 # Ciao, Hallo, Hey. I'm Albert.
 
 I build web portals, AI automations and websites from Merano, in the north of Italy. If something is slow, manual or ugly, I want to fix it. Usually with AI, always with coffee.
 
-**[Play with my 3D desk](https://heyalbi.dev)** (throw the duck, water the cactus, turn off the lights)
+**[Play with my 3D desk](https://heyalbi.dev)** (throw the marmot, shake the snow globe, ring the bell)
 
 ### Things I shipped
 
 | Project | What it is |
 | --- | --- |
-| [WebKeys](https://login.webkeys.tech) | A portal hotels use to issue digital keys, built from zero |
-| [FlexiPass](https://flexipass.tech) | Full website redesign with Next.js, SEO, AEO and GEO |
-| [FlexiPax](https://flexipax.tech) | New website for digital cabin keys on cruise ships and ferries |
-| [Pamibar](https://pamibar.it) | Complete rebuild for a hotel minibar supplier |
+| [WebKeys](https://heyalbi.dev/work/webkeys/) | A portal hotels use to issue digital keys, built from zero |
+| [FlexiPass](https://heyalbi.dev/work/flexipass/) | Website redesign, about 70% more Google impressions year on year |
+| [FlexiPax](https://heyalbi.dev/work/flexipax/) | New website for digital cabin keys on cruise ships and ferries |
+| [Pamibar](https://heyalbi.dev/work/pamibar/) | Full rebuild, 11x monthly Google impressions in four months |
 
 ### What I work with
 
